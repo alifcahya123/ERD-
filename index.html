@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Belajar Normalisasi pada ERD</title>
+    <style>
+      body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        background-color: #f9f9f9;
+        color: #333;
+        line-height: 1.7;
+        margin: 0;
+        padding: 0;
+      }
+      header {
+        background-color: #006400;
+        color: white;
+        padding: 20px;
+        text-align: center;
+        border-radius: 0 0 15px 15px;
+      }
+      nav {
+        text-align: center;
+        background-color: #e0f0e0;
+        padding: 10px;
+      }
+      nav a {
+        color: #006400;
+        text-decoration: none;
+        margin: 0 12px;
+        font-weight: bold;
+      }
+      article {
+        background-color: white;
+        margin: 20px auto;
+        padding: 25px;
+        width: 85%;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      }
+      h2 {
+        color: #004d00;
+      }
+      footer {
+        text-align: center;
+        padding: 20px;
+        background-color: #f0f0f0;
+        margin-top: 30px;
+      }
+      .btn-link {
+        background-color: #006400;
+        color: white;
+        padding: 8px 14px;
+        border-radius: 6px;
+        text-decoration: none;
+      }
+      .btn-youtube {
+        display: inline-block;
+        background-color: #ff0000;
+        color: white;
+        font-weight: bold;
+        text-decoration: none;
+        padding: 10px 18px;
+        border-radius: 6px;
+        margin-top: 10px;
+      }
+      .btn-youtube:hover {
+        background-color: #cc0000;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Belajar Normalisasi pada ERD</h1>
+      <p>
+        Memahami bagaimana cara merapikan struktur data dalam perancangan basis
+        data
+      </p>
+    </header>
+
+    <nav>
+      <a href="#post1">Normalisasi</a>
+      <a href="#post2">Video</a>
+    </nav>
+
+    <article id="post1">
+      <h2>Post 1: Apa Itu Normalisasi pada ERD?</h2>
+      <p>
+        <b>Normalisasi</b> adalah proses penting dalam perancangan basis data
+        yang tujuannya untuk <b>merapikan struktur tabel</b> agar data lebih
+        efisien, tidak duplikat, dan mudah dikelola. Dalam konteks
+        <b>ERD (Entity Relationship Diagram)</b>, normalisasi membantu
+        memastikan setiap tabel hanya menyimpan data yang benar-benar relevan
+        dengan entitasnya.
+      </p>
+      <p>
+        Dengan normalisasi, kita bisa menghindari masalah seperti data ganda
+        atau ketergantungan yang rumit antar kolom. Prosesnya dilakukan bertahap
+        dengan beberapa <b>tingkatan normalisasi</b>:
+      </p>
+      <ul>
+        <li>
+          <b>1NF (First Normal Form):</b> Setiap kolom harus berisi nilai
+          tunggal, tidak boleh ada data yang berulang dalam satu kolom.
+        </li>
+        <li>
+          <b>2NF (Second Normal Form):</b> Semua atribut non-kunci harus
+          sepenuhnya tergantung pada kunci utama (primary key).
+        </li>
+        <li>
+          <b>3NF (Third Normal Form):</b> Tidak boleh ada atribut non-kunci yang
+          bergantung pada atribut non-kunci lainnya.
+        </li>
+      </ul>
+      <p>
+        Contohnya, kalau kita punya tabel “Mahasiswa” yang mencatat nama dosen
+        pembimbing di kolom yang sama, maka data dosen bisa berulang. Dengan
+        normalisasi, kita pisahkan menjadi dua tabel: <b>Mahasiswa</b> dan
+        <b>Dosen</b>, lalu hubungkan lewat <i>foreign key</i>. Hasilnya, data
+        jadi lebih bersih dan mudah diatur.
+      </p>
+      <p>
+        Jadi, bisa dibilang normalisasi itu semacam “proses bebersih” database
+        biar strukturnya rapi, konsisten, dan siap dipakai dalam aplikasi nyata.
+      </p>
+    </article>
+
+    <article id="post2">
+      <h2>Post 2: Video Pembelajaran Normalisasi</h2>
+      <p>
+        Buat kamu yang lebih suka belajar lewat video, berikut ada penjelasan
+        menarik tentang konsep normalisasi dan bagaimana penerapannya di dunia
+        nyata. Yuk, tonton videonya di bawah ini!
+      </p>
+      <a href="https://youtu.be/zQzvB4XgjDE" target="_blank" class="btn-youtube"
+        >🎬 Tonton di YouTube</a
+      >
+    </article>
+
+    <footer>
+      <p>
+        © 2025 – Belajar Normalisasi |
+        <a href="https://www.ubpkarawang.ac.id" class="btn-link" target="_blank"
+          >Kunjungi UBP Karawang</a
+        >
+      </p>
+    </footer>
+  </body>
+</html>
